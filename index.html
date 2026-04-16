@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kapan Darbar Banquet | Best Banquet in Kathmandu | Best Banquet in Budhanilkantha</title>
+<meta name="description" content="Kapan Darbar Banquet – the most regal and luxurious banquet hall in Budhanilkantha, Kathmandu. Perfect for weddings, receptions, corporate events and celebrations.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Cinzel:wght@400;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-pale: #F5E6C0;
+    --maroon: #5C1A1A;
+    --maroon-deep: #3A0A0A;
+    --maroon-mid: #7D2828;
+    --cream: #FAF6EE;
+    --ivory: #F2EAD8;
+    --dark: #1A0A0A;
+    --text-muted: #8A7060;
+    --border: rgba(201,168,76,0.25);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ─── ORNAMENT ─── */
+  .ornament {
+    display: block;
+    text-align: center;
+    color: var(--gold);
+    font-size: 22px;
+    letter-spacing: 8px;
+    margin: 12px 0;
+    opacity: 0.7;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    background: rgba(26,10,10,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s;
+  }
+  .nav-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-decoration: none;
+  }
+  .nav-logo span { display: block; font-size: 9px; font-weight: 400; color: var(--gold-light); letter-spacing: 4px; text-transform: uppercase; margin-top: 2px; }
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-book {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 10px 22px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+  }
+  .nav-book:hover { background: var(--gold); color: var(--dark); }
+
+  /* ─── HERO ─── */
+  #hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background: var(--maroon-deep);
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(92,26,26,0.6) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 50%, rgba(201,168,76,0.08) 0%, transparent 60%),
+      linear-gradient(160deg, #3A0A0A 0%, #1A0A0A 40%, #2C0D0D 100%);
+  }
+  .hero-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(201,168,76,0.03) 60px, rgba(201,168,76,0.03) 61px),
+      repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(201,168,76,0.03) 60px, rgba(201,168,76,0.03) 61px);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 120px 24px 80px;
+    max-width: 900px;
+    animation: fadeUp 1.2s ease both;
+  }
+  .hero-eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+    display: block;
+  }
+  .hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(40px, 7vw, 88px);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.05;
+    margin-bottom: 10px;
+  }
+  .hero-title .gold { color: var(--gold); }
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(16px, 2.5vw, 24px);
+    font-style: italic;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 40px;
+    font-weight: 300;
+    letter-spacing: 1px;
+  }
+  .hero-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid var(--border);
+    padding: 10px 24px;
+    border-radius: 2px;
+    margin-bottom: 40px;
+  }
+  .stars { color: var(--gold); font-size: 16px; letter-spacing: 3px; }
+  .rating-text { font-size: 13px; color: rgba(255,255,255,0.7); letter-spacing: 1px; }
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 64px;
+  }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    padding: 16px 40px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+  .btn-gold:hover { background: var(--gold-light); }
+  .btn-ghost {
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 16px 40px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-info {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--border);
+    padding-top: 40px;
+  }
+  .hero-info-item {
+    text-align: center;
+  }
+  .hero-info-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .hero-info-val {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    color: rgba(255,255,255,0.8);
+  }
+  .scroll-indicator {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,0.35);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+  .scroll-indicator::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+  }
+
+  /* ─── BOOKING WIDGET ─── */
+  .booking-bar {
+    background: var(--maroon);
+    padding: 36px 48px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-bottom: 3px solid var(--gold);
+  }
+  .booking-bar-title {
+    width: 100%;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .booking-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 160px;
+  }
+  .booking-field label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 500;
+  }
+  .booking-field select,
+  .booking-field input {
+    background: rgba(0,0,0,0.3);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: #fff;
+    padding: 12px 16px;
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: border 0.2s;
+    appearance: none;
+  }
+  .booking-field select:focus,
+  .booking-field input:focus { border-color: var(--gold); }
+  .booking-field select option { background: var(--maroon-deep); color: #fff; }
+  .booking-btn {
+    background: var(--gold);
+    color: var(--dark);
+    border: none;
+    padding: 13px 32px;
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s;
+    white-space: nowrap;
+  }
+  .booking-btn:hover { background: var(--gold-light); }
+  .powered-by {
+    width: 100%;
+    text-align: center;
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 2px;
+    margin-top: 12px;
+  }
+  .powered-by span { color: var(--gold); font-style: italic; }
+
+  /* ─── SECTION BASE ─── */
+  section {
+    padding: 96px 48px;
+  }
+  .section-inner { max-width: 1100px; margin: 0 auto; }
+  .section-tag {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+    display: block;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+  .section-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(26px, 4vw, 44px);
+    font-weight: 600;
+    text-align: center;
+    color: var(--maroon-deep);
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .section-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 56px;
+    font-weight: 300;
+  }
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: center;
+    margin: 20px 0 48px;
+  }
+  .divider::before, .divider::after {
+    content: '';
+    height: 1px;
+    width: 80px;
+    background: linear-gradient(to right, transparent, var(--gold));
+  }
+  .divider::after { background: linear-gradient(to left, transparent, var(--gold)); }
+  .divider-diamond {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+  }
+
+  /* ─── ABOUT ─── */
+  #about { background: var(--cream); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .about-img-stack {
+    position: relative;
+    height: 480px;
+  }
+  .about-img-main {
+    position: absolute;
+    top: 0; left: 0;
+    width: 75%;
+    height: 85%;
+    background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-deep) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.2);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    font-style: italic;
+    letter-spacing: 2px;
+    overflow: hidden;
+  }
+  .about-img-main::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(201,168,76,0.04) 10px, rgba(201,168,76,0.04) 11px);
+  }
+  .about-img-accent {
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 55%;
+    height: 55%;
+    background: linear-gradient(135deg, var(--gold) 0%, var(--maroon-mid) 100%);
+    border: 6px solid var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.3);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-style: italic;
+    letter-spacing: 2px;
+  }
+  .about-stat {
+    position: absolute;
+    top: 40%;
+    left: -24px;
+    background: var(--maroon-deep);
+    border: 1px solid var(--gold);
+    padding: 16px 20px;
+    text-align: center;
+  }
+  .about-stat-num {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    color: var(--gold);
+    font-weight: 700;
+    display: block;
+  }
+  .about-stat-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    display: block;
+    margin-top: 2px;
+  }
+  .about-text h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    color: var(--maroon-deep);
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+  .about-text p {
+    font-size: 15px;
+    line-height: 1.85;
+    color: #4A3728;
+    margin-bottom: 20px;
+    font-weight: 300;
+  }
+  .about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  .about-feat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--maroon-mid);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+  .about-feat::before {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 1px;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+
+  /* ─── HALLS ─── */
+  #halls { background: var(--maroon-deep); }
+  #halls .section-title { color: #fff; }
+  #halls .section-subtitle { color: rgba(255,255,255,0.5); }
+  .halls-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2px;
+    margin-top: 0;
+  }
+  .hall-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .hall-img {
+    height: 420px;
+    background: linear-gradient(160deg, #5C1A1A 0%, #2C0D0D 100%);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.5s ease;
+  }
+  .hall-card:hover .hall-img { transform: scale(1.03); }
+  .hall-img-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, var(--maroon) 0%, var(--maroon-deep) 100%);
+  }
+  .hall-img-inner.h2 { background: linear-gradient(160deg, #4A2020 0%, #1A0A0A 100%); }
+  .hall-img-inner.h3 { background: linear-gradient(160deg, #6B3030 0%, #2C0D0D 100%); }
+  .hall-img-placeholder {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-style: italic;
+    color: rgba(255,255,255,0.15);
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 20px;
+  }
+  .hall-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10,2,2,0.95) 0%, rgba(10,2,2,0.2) 50%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 32px;
+  }
+  .hall-tag {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .hall-name {
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .hall-desc {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.6;
+    margin-bottom: 16px;
+    max-width: 280px;
+  }
+  .hall-capacity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+  .hall-capacity-dot {
+    width: 4px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+
+  /* ─── AMENITIES ─── */
+  #amenities { background: var(--ivory); }
+  .amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+  }
+  .amenity-card {
+    background: #fff;
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 32px 24px;
+    text-align: center;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .amenity-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+  }
+  .amenity-card:hover::before { transform: scaleX(1); }
+  .amenity-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(92,26,26,0.08); }
+  .amenity-icon {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 14px;
+  }
+  .amenity-title {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--maroon-deep);
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+  .amenity-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  /* ─── PACKAGES ─── */
+  #packages { background: var(--cream); }
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .pkg {
+    border: 1px solid var(--border);
+    padding: 40px 32px;
+    position: relative;
+    transition: all 0.3s;
+    background: #fff;
+  }
+  .pkg:hover { border-color: var(--gold); box-shadow: 0 16px 48px rgba(92,26,26,0.1); }
+  .pkg.featured {
+    background: var(--maroon-deep);
+    border-color: var(--gold);
+    border-width: 2px;
+  }
+  .pkg-badge {
+    position: absolute;
+    top: -13px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--dark);
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 5px 20px;
+    white-space: nowrap;
+  }
+  .pkg-tier {
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .pkg-name {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--maroon-deep);
+    margin-bottom: 4px;
+  }
+  .pkg.featured .pkg-name { color: #fff; }
+  .pkg-capacity {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    color: var(--maroon-mid);
+    margin: 16px 0 4px;
+    font-weight: 600;
+  }
+  .pkg.featured .pkg-capacity { color: var(--gold); }
+  .pkg-cap-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+  }
+  .pkg.featured .pkg-cap-label { color: rgba(255,255,255,0.5); }
+  .pkg-sep { height: 1px; background: var(--border); margin-bottom: 24px; }
+  .pkg.featured .pkg-sep { background: rgba(201,168,76,0.2); }
+  .pkg-list {
+    list-style: none;
+    margin-bottom: 32px;
+  }
+  .pkg-list li {
+    font-size: 13px;
+    color: #4A3728;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .pkg.featured .pkg-list li { color: rgba(255,255,255,0.75); border-bottom-color: rgba(255,255,255,0.05); }
+  .pkg-list li::before {
+    content: '✦';
+    color: var(--gold);
+    font-size: 8px;
+    flex-shrink: 0;
+  }
+  .pkg-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    color: var(--maroon-deep);
+    background: transparent;
+  }
+  .pkg-btn:hover { background: var(--gold); color: var(--dark); }
+  .pkg.featured .pkg-btn { background: var(--gold); color: var(--dark); border-color: var(--gold); }
+  .pkg.featured .pkg-btn:hover { background: var(--gold-light); }
+
+  /* ─── GALLERY ─── */
+  #gallery { background: var(--maroon-deep); padding-bottom: 80px; }
+  #gallery .section-title { color: #fff; }
+  #gallery .section-subtitle { color: rgba(255,255,255,0.45); }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 240px 240px;
+    gap: 6px;
+  }
+  .gallery-cell {
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+  .gallery-cell:first-child { grid-row: 1 / 3; }
+  .gallery-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .gallery-cell:hover .gallery-inner { transform: scale(1.05); }
+  .g-bg-1 { background: linear-gradient(135deg, #5C1A1A 0%, #2C0D0D 100%); }
+  .g-bg-2 { background: linear-gradient(135deg, #7D2828 0%, #3A0A0A 100%); }
+  .g-bg-3 { background: linear-gradient(135deg, #4A1010 0%, #1A0505 100%); }
+  .g-bg-4 { background: linear-gradient(135deg, #C9A84C 0%, #5C1A1A 100%); }
+  .g-bg-5 { background: linear-gradient(135deg, #3A0A0A 0%, #5C2020 100%); }
+  .gallery-label {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-style: italic;
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+  }
+  .gallery-placeholder {
+    color: rgba(255,255,255,0.12);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 12px;
+  }
+
+  /* ─── REVIEWS ─── */
+  #reviews { background: var(--ivory); }
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .review-card {
+    background: #fff;
+    border: 1px solid rgba(201,168,76,0.15);
+    padding: 32px;
+    position: relative;
+  }
+  .review-quote {
+    position: absolute;
+    top: 20px; right: 24px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    color: rgba(201,168,76,0.12);
+    line-height: 1;
+    font-weight: 700;
+  }
+  .review-stars { color: var(--gold); font-size: 14px; letter-spacing: 3px; margin-bottom: 16px; }
+  .review-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #3A2010;
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 20px;
+  }
+  .review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid rgba(201,168,76,0.15);
+    padding-top: 16px;
+  }
+  .review-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--maroon), var(--gold));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    color: #fff;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .review-name {
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--maroon-deep);
+    margin-bottom: 2px;
+    letter-spacing: 0.5px;
+  }
+  .review-date { font-size: 11px; color: var(--text-muted); }
+
+  /* ─── FAQ ─── */
+  #faq { background: var(--cream); }
+  .faq-list { max-width: 760px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .faq-q {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+    cursor: pointer;
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    color: var(--maroon-deep);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    gap: 16px;
+  }
+  .faq-q:hover { color: var(--maroon-mid); }
+  .faq-icon {
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 16px;
+    flex-shrink: 0;
+    transition: transform 0.3s;
+    font-style: normal;
+  }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    font-size: 14px;
+    color: #5A4030;
+    line-height: 1.85;
+    font-weight: 300;
+  }
+  .faq-a-inner { padding: 0 0 24px; }
+  .faq-item.open .faq-a { max-height: 300px; }
+
+  /* ─── CONTACT ─── */
+  #contact { background: var(--maroon-deep); }
+  #contact .section-title { color: #fff; }
+  #contact .section-subtitle { color: rgba(255,255,255,0.45); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .contact-info-list { display: flex; flex-direction: column; gap: 24px; }
+  .contact-info-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 20px;
+    border: 1px solid rgba(201,168,76,0.15);
+    background: rgba(255,255,255,0.03);
+  }
+  .contact-info-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .contact-info-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 4px;
+    display: block;
+    font-weight: 500;
+  }
+  .contact-info-val {
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.6;
+  }
+  .contact-form {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 40px;
+  }
+  .form-title {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    color: var(--gold);
+    margin-bottom: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .form-row { margin-bottom: 18px; }
+  .form-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .form-input, .form-select, .form-textarea {
+    width: 100%;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid rgba(201,168,76,0.2);
+    color: #fff;
+    padding: 13px 16px;
+    font-family: 'Jost', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+    appearance: none;
+  }
+  .form-input::placeholder, .form-textarea::placeholder { color: rgba(255,255,255,0.25); }
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--gold); }
+  .form-select option { background: var(--maroon-deep); }
+  .form-textarea { resize: vertical; min-height: 100px; }
+  .form-submit {
+    width: 100%;
+    padding: 16px;
+    background: var(--gold);
+    border: none;
+    color: var(--dark);
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 8px;
+  }
+  .form-submit:hover { background: var(--gold-light); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #0D0404;
+    padding: 60px 48px 32px;
+    border-top: 1px solid rgba(201,168,76,0.15);
+  }
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(201,168,76,0.1);
+  }
+  .footer-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+  .footer-logo-sub {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: rgba(255,255,255,0.3);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .footer-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: rgba(255,255,255,0.4);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+  .footer-col-title {
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-links a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-contact-item {
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 10px;
+    display: flex;
+    gap: 8px;
+  }
+  .footer-contact-item .fi { color: var(--gold); }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .footer-copy { font-size: 11px; color: rgba(255,255,255,0.2); }
+  .footer-powered { font-size: 11px; color: rgba(255,255,255,0.2); }
+  .footer-powered span { color: var(--gold); font-style: italic; }
+
+  /* ─── WHATSAPP FLOAT ─── */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px; right: 28px;
+    width: 56px; height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 26px;
+    z-index: 999;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    transition: transform 0.3s;
+  }
+  .whatsapp-float:hover { transform: scale(1.1); }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+  .fade-in {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    nav { padding: 0 24px; }
+    .nav-links { display: none; }
+    section { padding: 64px 24px; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-img-stack { height: 320px; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 200px 200px 200px; }
+    .gallery-cell:first-child { grid-row: auto; }
+    .footer-top { grid-template-columns: 1fr; }
+    .booking-bar { padding: 28px 24px; }
+    .form-two { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .hero-info { gap: 20px; }
+    .about-stat { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    Kapan Darbar
+    <span>Banquet Hall · Budhanilkantha</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#halls">Our Halls</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#contact" class="nav-book">Book Now</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Budhanilkantha, Kathmandu · Est. 2018</span>
+    <h1 class="hero-title">Kapan <span class="gold">Darbar</span><br>Banquet</h1>
+    <p class="hero-subtitle">Where Every Celebration Becomes a Cherished Legacy</p>
+    <div class="hero-rating">
+      <span class="stars">★★★★★</span>
+      <span class="rating-text">4.6 Rating · 18 Google Reviews</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-gold">Book Your Event</a>
+      <a href="tel:015929000" class="btn-ghost">📞 01-5929000</a>
+    </div>
+    <div class="hero-info">
+      <div class="hero-info-item">
+        <span class="hero-info-label">Location</span>
+        <span class="hero-info-val">Pragati Marg, Budhanilkantha</span>
+      </div>
+      <div class="hero-info-item">
+        <span class="hero-info-label">Capacity</span>
+        <span class="hero-info-val">Up to 500+ Guests</span>
+      </div>
+      <div class="hero-info-item">
+        <span class="hero-info-label">Events</span>
+        <span class="hero-info-val">Weddings · Corporate · Parties</span>
+      </div>
+      <div class="hero-info-item">
+        <span class="hero-info-label">Service</span>
+        <span class="hero-info-val">Dine-in Available</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">Scroll</div>
+</section>
+
+<!-- BOOKING BAR -->
+<div class="booking-bar">
+  <div class="booking-bar-title">Check Availability & Estimate Cost</div>
+  <div class="booking-field">
+    <label>Shift</label>
+    <select>
+      <option>Morning</option>
+      <option>Evening</option>
+      <option>Whole Day</option>
+    </select>
+  </div>
+  <div class="booking-field">
+    <label>Event Type</label>
+    <select>
+      <option>Wedding</option>
+      <option>Reception</option>
+      <option>Anniversary</option>
+      <option>Corporate Event</option>
+      <option>Birthday Party</option>
+      <option>Other</option>
+    </select>
+  </div>
+  <div class="booking-field">
+    <label>Event Date</label>
+    <input type="date" />
+  </div>
+  <div class="booking-field">
+    <label>Guests</label>
+    <input type="number" placeholder="e.g. 300" />
+  </div>
+  <button class="booking-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Check & Book</button>
+  <div class="powered-by">Seamless event booking — <span>No charges during booking</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <span class="section-tag fade-in">About Kapan Darbar</span>
+    <h2 class="section-title fade-in">A Truly Royal Experience</h2>
+    <div class="divider"><span class="divider-diamond">✦ ✦ ✦</span></div>
+    <div class="about-grid">
+      <div class="about-img-stack fade-in">
+        <div class="about-img-main">
+          <div style="text-align:center;">
+            <div style="color:rgba(255,255,255,0.15);font-family:'Cinzel',serif;font-size:16px;letter-spacing:3px;">Main Hall</div>
+            <div style="color:rgba(255,255,255,0.08);font-size:12px;font-style:italic;margin-top:8px;">[Add your photo here]</div>
+          </div>
+        </div>
+        <div class="about-img-accent">
+          <div style="text-align:center;">
+            <div style="color:rgba(255,255,255,0.25);font-family:'Cinzel',serif;font-size:13px;letter-spacing:2px;">Courtyard</div>
+          </div>
+        </div>
+        <div class="about-stat">
+          <span class="about-stat-num">500+</span>
+          <span class="about-stat-label">Guest Capacity</span>
+        </div>
+      </div>
+      <div class="about-text fade-in">
+        <h3>Where Luxury<br>Meets Celebration</h3>
+        <p>Kapan Darbar Banquet stands as Budhanilkantha's most distinguished event venue — a masterpiece of elegant architecture nestled along the serene Pragati Marg. From the moment your guests arrive, every detail is crafted to evoke wonder and warmth.</p>
+        <p>Our venue is a stunning blend of classical grandeur and modern luxury, with soaring interiors, intricate décor, and impeccable service that transforms any celebration into a regal affair. Whether it's an intimate gathering or a grand wedding, we bring your vision to life with unmatched care.</p>
+        <div class="about-features">
+          <div class="about-feat">Grand Chandeliers</div>
+          <div class="about-feat">Custom Décor</div>
+          <div class="about-feat">Premium Catering</div>
+          <div class="about-feat">Full AV Setup</div>
+          <div class="about-feat">Ample Parking</div>
+          <div class="about-feat">Expert Coordination</div>
+          <div class="about-feat">Outdoor Courtyard</div>
+          <div class="about-feat">Bridal Suite</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HALLS -->
+<section id="halls">
+  <div class="section-inner">
+    <span class="section-tag fade-in">Our Venues</span>
+    <h2 class="section-title fade-in">Our Grand Halls</h2>
+    <p class="section-subtitle fade-in">Each space designed to turn moments into memories</p>
+    <div class="halls-grid fade-in">
+      <div class="hall-card">
+        <div class="hall-img">
+          <div class="hall-img-inner">
+            <div class="hall-img-placeholder">Main Banquet Hall<br><small>[Add photo]</small></div>
+          </div>
+        </div>
+        <div class="hall-overlay">
+          <div class="hall-tag">Indoor · Luxury</div>
+          <div class="hall-name">The Grand Darbar Hall</div>
+          <div class="hall-desc">A majestic indoor space with soaring ceilings, ornate chandeliers, and regal décor — perfect for grand weddings and galas.</div>
+          <div class="hall-capacity"><span class="hall-capacity-dot"></span>Up to 500 Guests<span class="hall-capacity-dot"></span>Full AV & Lighting</div>
+        </div>
+      </div>
+      <div class="hall-card">
+        <div class="hall-img">
+          <div class="hall-img-inner h2">
+            <div class="hall-img-placeholder">Dining Area<br><small>[Add photo]</small></div>
+          </div>
+        </div>
+        <div class="hall-overlay">
+          <div class="hall-tag">Dining · Elegant</div>
+          <div class="hall-name">The Royal Buffet Hall</div>
+          <div class="hall-desc">An exclusive dining experience with a grand buffet counter, artistic décor, and premium seating for every guest.</div>
+          <div class="hall-capacity"><span class="hall-capacity-dot"></span>Up to 300 Guests<span class="hall-capacity-dot"></span>Full Catering Setup</div>
+        </div>
+      </div>
+      <div class="hall-card">
+        <div class="hall-img">
+          <div class="hall-img-inner h3">
+            <div class="hall-img-placeholder">Outdoor Courtyard<br><small>[Add photo]</small></div>
+          </div>
+        </div>
+        <div class="hall-overlay">
+          <div class="hall-tag">Outdoor · Open Air</div>
+          <div class="hall-name">The Garden Courtyard</div>
+          <div class="hall-desc">A lush open-air space for pre-wedding functions, cocktail hours, and garden receptions under the Kathmandu sky.</div>
+          <div class="hall-capacity"><span class="hall-capacity-dot"></span>Up to 200 Guests<span class="hall-capacity-dot"></span>Day & Night Setup</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+  <div class="section-inner">
+    <span class="section-tag fade-in">What We Offer</span>
+    <h2 class="section-title fade-in">World-Class Amenities</h2>
+    <div class="divider fade-in"><span class="divider-diamond">✦ ✦ ✦</span></div>
+    <div class="amenities-grid">
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">🏛️</span>
+        <div class="amenity-title">Grand Architecture</div>
+        <div class="amenity-desc">Ornate interiors with high ceilings, intricate wall designs, and a regal ambiance that sets the stage for unforgettable celebrations.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">✨</span>
+        <div class="amenity-title">Chandeliers & Lighting</div>
+        <div class="amenity-desc">Dazzling chandelier setups and dynamic lighting to create the perfect mood for every event — from intimate to grand.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">🍽️</span>
+        <div class="amenity-title">Premium Catering</div>
+        <div class="amenity-desc">Curated menus featuring Nepali, Indian, Continental, and Chinese cuisine prepared by experienced chefs.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">🎵</span>
+        <div class="amenity-title">AV & Sound System</div>
+        <div class="amenity-desc">State-of-the-art sound, projection screens, and stage lighting for live music, speeches, and entertainment.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">🅿️</span>
+        <div class="amenity-title">Ample Parking</div>
+        <div class="amenity-desc">Spacious on-site parking with easy access from Pragati Marg, Budhanilkantha — no parking worries for your guests.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">🌿</span>
+        <div class="amenity-title">Outdoor Courtyard</div>
+        <div class="amenity-desc">A beautiful open-air space for mandap ceremonies, cocktail hours, and garden receptions with decorative lighting.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">👗</span>
+        <div class="amenity-title">Bridal Suite</div>
+        <div class="amenity-desc">A dedicated, luxuriously appointed bridal changing room for the bride and bridal party to prepare in comfort.</div>
+      </div>
+      <div class="amenity-card fade-in">
+        <span class="amenity-icon">📸</span>
+        <div class="amenity-title">Photo-Perfect Spaces</div>
+        <div class="amenity-desc">Every corner of our venue is designed to be a stunning backdrop for wedding photos and cinematic videos.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="section-inner">
+    <span class="section-tag fade-in">Our Offerings</span>
+    <h2 class="section-title fade-in">Event Packages</h2>
+    <p class="section-subtitle fade-in">Crafted for every occasion, customizable to your vision</p>
+    <div class="packages-grid">
+      <div class="pkg fade-in">
+        <div class="pkg-tier">Intimate</div>
+        <div class="pkg-name">Silver</div>
+        <div class="pkg-capacity">50–150</div>
+        <div class="pkg-cap-label">Guests · Morning or Evening Shift</div>
+        <div class="pkg-sep"></div>
+        <ul class="pkg-list">
+          <li>Elegantly decorated hall setup</li>
+          <li>Standard catering menu</li>
+          <li>Basic sound & PA system</li>
+          <li>Event coordinator assigned</li>
+          <li>Parking for guests</li>
+          <li>Dine-in service included</li>
+        </ul>
+        <a href="#contact" class="pkg-btn">Enquire Now</a>
+      </div>
+      <div class="pkg featured fade-in">
+        <div class="pkg-badge">Most Popular</div>
+        <div class="pkg-tier">Grand</div>
+        <div class="pkg-name">Gold</div>
+        <div class="pkg-capacity">150–350</div>
+        <div class="pkg-cap-label">Guests · Flexible Shifts</div>
+        <div class="pkg-sep"></div>
+        <ul class="pkg-list">
+          <li>Premium hall & décor package</li>
+          <li>Full catering with live counters</li>
+          <li>Full AV, stage & lighting setup</li>
+          <li>Dedicated event coordinator</li>
+          <li>Bridal suite access</li>
+          <li>Photography-ready spaces</li>
+          <li>Valet parking assistance</li>
+        </ul>
+        <a href="#contact" class="pkg-btn">Enquire Now</a>
+      </div>
+      <div class="pkg fade-in">
+        <div class="pkg-tier">Royal</div>
+        <div class="pkg-name">Platinum</div>
+        <div class="pkg-capacity">350–500+</div>
+        <div class="pkg-cap-label">Guests · Full Day / Whole Venue</div>
+        <div class="pkg-sep"></div>
+        <ul class="pkg-list">
+          <li>Full venue buyout & décor</li>
+          <li>Custom menu & live stations</li>
+          <li>Premium AV, DJ & entertainment</li>
+          <li>Full event management team</li>
+          <li>Outdoor courtyard access</li>
+          <li>Bridal suite + groom's lounge</li>
+          <li>Valet & dedicated parking crew</li>
+        </ul>
+        <a href="#contact" class="pkg-btn">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-inner">
+    <span class="section-tag fade-in">A Visual Tour</span>
+    <h2 class="section-title fade-in">Our Gallery</h2>
+    <p class="section-subtitle fade-in">A glimpse into the grandeur of Kapan Darbar</p>
+    <div class="gallery-grid fade-in">
+      <div class="gallery-cell">
+        <div class="gallery-inner g-bg-1">
+          <div class="gallery-placeholder">Main Banquet Hall<br>[Add Your Photo]</div>
+        </div>
+        <div class="gallery-label">Grand Darbar Hall</div>
+      </div>
+      <div class="gallery-cell">
+        <div class="gallery-inner g-bg-2">
+          <div class="gallery-placeholder">Wedding Setup<br>[Add Photo]</div>
+        </div>
+        <div class="gallery-label">Wedding Décor</div>
+      </div>
+      <div class="gallery-cell">
+        <div class="gallery-inner g-bg-3">
+          <div class="gallery-placeholder">Stage<br>[Add Photo]</div>
+        </div>
+        <div class="gallery-label">Stage & Mandap</div>
+      </div>
+      <div class="gallery-cell">
+        <div class="gallery-inner g-bg-4">
+          <div class="gallery-placeholder">Buffet Area<br>[Add Photo]</div>
+        </div>
+        <div class="gallery-label">Buffet Dining</div>
+      </div>
+      <div class="gallery-cell">
+        <div class="gallery-inner g-bg-5">
+          <div class="gallery-placeholder">Courtyard<br>[Add Photo]</div>
+        </div>
+        <div class="gallery-label">Garden Courtyard</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-inner">
+    <span class="section-tag fade-in">Testimonials</span>
+    <h2 class="section-title fade-in">What Our Guests Say</h2>
+    <div class="divider fade-in"><span class="divider-diamond">✦ ✦ ✦</span></div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The hall was absolutely stunning — from the chandeliers to the stage setup, every detail was perfect. Our wedding guests were in awe from the moment they walked in.</p>
+        <div class="review-author">
+          <div class="review-avatar">SR</div>
+          <div>
+            <div class="review-name">Sunita & Rajesh</div>
+            <div class="review-date">Wedding Reception · March 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Exceptional hospitality and a truly royal ambiance. The catering team went above and beyond to accommodate all our requirements. Highly recommend for any grand event.</p>
+        <div class="review-author">
+          <div class="review-avatar">PM</div>
+          <div>
+            <div class="review-name">Prakash Maharjan</div>
+            <div class="review-date">Corporate Gala · January 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">Beautiful venue with ample parking and a dedicated team. The outdoor courtyard gave our bridal cocktail hour the magical open-air feel we had always dreamed of.</p>
+        <div class="review-author">
+          <div class="review-avatar">AS</div>
+          <div>
+            <div class="review-name">Aarati Shrestha</div>
+            <div class="review-date">Bridal Reception · November 2024</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <span class="section-tag fade-in">Questions & Answers</span>
+    <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+    <div class="divider fade-in"><span class="divider-diamond">✦ ✦ ✦</span></div>
+    <div class="faq-list fade-in">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What is the maximum capacity of Kapan Darbar Banquet? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">Our grand hall can accommodate up to 500+ guests comfortably. We offer flexible seating arrangements that can be customized based on the nature of your event — from theatre-style corporate setups to round-table wedding banquets.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you provide catering services? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes! We offer comprehensive in-house catering with curated menus covering Nepali, Indian, Continental, and Chinese cuisine. Our culinary team works with you to design a menu that suits your tastes, dietary requirements, and budget. Live counter stations are also available for select packages.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I visit the venue before booking? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely! We warmly welcome venue tours. Simply call us at 01-5929000 or submit an enquiry form and our team will arrange a convenient time for you to visit, walk through the halls, and meet our event coordinator.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What types of events can be hosted here? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">We host a wide range of events including weddings, bridal receptions, engagement ceremonies, anniversary celebrations, birthday parties, corporate conferences, product launches, gala dinners, and more. Our team customizes the setup for each event type.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Is parking available at the venue? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">Yes, we have ample on-site parking space for a large number of vehicles. Our Gold and Platinum packages also include valet parking assistance for added convenience for your guests.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can we bring external decorators or caterers? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">We have trusted in-house decoration and catering teams who deliver exceptional results. However, we are open to discussions about external vendors for specific requests. Please speak to our coordinator to understand the available options and any associated terms.</div></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How far in advance should I book the venue? <i class="faq-icon">+</i></div>
+        <div class="faq-a"><div class="faq-a-inner">We recommend booking at least 3–6 months in advance, especially for weddings and large events, as dates fill quickly during peak seasons (October–December and February–May). Contact us early to secure your preferred date.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <span class="section-tag fade-in">Get In Touch</span>
+    <h2 class="section-title fade-in">Book Your Event Today</h2>
+    <p class="section-subtitle fade-in">Let us craft an unforgettable experience for your most precious moments</p>
+    <div class="contact-grid">
+      <div class="contact-info-list fade-in">
+        <div class="contact-info-item">
+          <span class="contact-info-icon">📍</span>
+          <div>
+            <span class="contact-info-label">Address</span>
+            <div class="contact-info-val">P9P9+F36, Pragati Marg<br>Budhanilkantha 44600, Kathmandu</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-icon">📞</span>
+          <div>
+            <span class="contact-info-label">Phone</span>
+            <div class="contact-info-val">01-5929000</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-icon">🕐</span>
+          <div>
+            <span class="contact-info-label">Office Hours</span>
+            <div class="contact-info-val">Sunday – Saturday<br>9:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-icon">💬</span>
+          <div>
+            <span class="contact-info-label">WhatsApp</span>
+            <div class="contact-info-val">Available for quick queries<br>& instant booking support</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form fade-in">
+        <div class="form-title">Send an Enquiry</div>
+        <div class="form-two">
+          <div class="form-row">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-input" placeholder="Your full name" />
+          </div>
+          <div class="form-row">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-input" placeholder="98XXXXXXXX" />
+          </div>
+        </div>
+        <div class="form-row">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" placeholder="your@email.com" />
+        </div>
+        <div class="form-two">
+          <div class="form-row">
+            <label class="form-label">Event Type</label>
+            <select class="form-select form-input">
+              <option>Wedding / Reception</option>
+              <option>Engagement Ceremony</option>
+              <option>Birthday Party</option>
+              <option>Anniversary</option>
+              <option>Corporate Event</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label class="form-label">Event Date</label>
+            <input type="date" class="form-input" />
+          </div>
+        </div>
+        <div class="form-two">
+          <div class="form-row">
+            <label class="form-label">No. of Guests</label>
+            <input type="number" class="form-input" placeholder="e.g. 250" />
+          </div>
+          <div class="form-row">
+            <label class="form-label">Preferred Shift</label>
+            <select class="form-select form-input">
+              <option>Morning</option>
+              <option>Evening</option>
+              <option>Whole Day</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <label class="form-label">Your Message</label>
+          <textarea class="form-textarea" placeholder="Tell us about your event, special requirements, or any questions..."></textarea>
+        </div>
+        <button class="form-submit">Send Enquiry</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Kapan Darbar Banquet</div>
+        <div class="footer-logo-sub">Budhanilkantha · Kathmandu · Nepal</div>
+        <p class="footer-tagline">Where every celebration becomes<br>a cherished legacy.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#halls">Our Halls</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact & Booking</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item"><span class="fi">📍</span> Pragati Marg, Budhanilkantha 44600</div>
+        <div class="footer-contact-item"><span class="fi">📞</span> 01-5929000</div>
+        <div class="footer-contact-item"><span class="fi">🕐</span> Sun–Sat: 9AM – 8PM</div>
+        <div class="footer-contact-item"><span class="fi">⭐</span> 4.6 Rating · 18 Reviews</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Kapan Darbar Banquet. All rights reserved.</div>
+      <div class="footer-powered">Best Banquet in Budhanilkantha · Best Banquet in Kathmandu · <span>Powered by Kapan Darbar</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/9779800000000" class="whatsapp-float" title="Chat on WhatsApp">💬</a>
+
+<script>
+  // FAQ toggle
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Scroll fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 60) {
+      nav.style.height = '60px';
+    } else {
+      nav.style.height = '72px';
+    }
+  });
+</script>
+</body>
+</html>
